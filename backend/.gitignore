@@ -1,0 +1,25 @@
+node_modules/
+logs.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*    
+# Additional ignore rules
+logs/
+*.log
+.env
+.DS_Store
+dist/
+build/
+coverage/
+*.swp
+*.swo
+.vscode/
+.idea/
+*.tgz
+.nyc_output/
+*.sqlite
+*.db
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
